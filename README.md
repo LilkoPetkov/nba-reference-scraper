@@ -18,7 +18,7 @@ This is a Go-based web scraper for [basketball-reference.com](https://www.basket
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/your-username/nba_ref_scraper.git
+    git@github.com:LilkoPetkov/nba-reference-scraper.git
     ```
 2.  Navigate to the project directory:
     ```bash
